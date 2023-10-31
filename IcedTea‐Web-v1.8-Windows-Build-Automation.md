@@ -19,7 +19,12 @@ curl -o rhino.jar https://repo1.maven.org/maven2/org/mozilla/rhino/1.7.14/rhino-
 git clone git@github.com:martinhickson/IcedTea-Web-1.git 
 cd IcedTea-Web-1/
 git checkout 1.8   #1.8 branch, alternatively checkout a specific tag
-automake           #Required for any changes to Makefile.am
+
+#Required for any changes to Makefile.am:
+rm Makefile
+rm Makefile.in
+automake
+
 autoreconf -i      #Required for any changes to configure.ac
 export PATH=/usr/lib/jvm/openjdk/bin/:$PATH
 cp html-gen.sh html-gen-windows-line-endings.sh
