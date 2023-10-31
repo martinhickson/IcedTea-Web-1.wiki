@@ -40,4 +40,4 @@ If errors are encountered running make, then rerunning with the following argume
 
 make 2>&1 | grep error
 
-Additionally, make sure there are no superfluous netx jars in the JDK extension directories, especially C:\Windows\Sun\Java\lib\ext and /usr/lib/jvm/openjdk/jre/lib/ext , then when running _make_, ensure the install is clean and there aren't any locked files.
+Additionally, make sure there are no superfluous netx jars in the JDK extension directories, especially C:\Windows\Sun\Java\lib\ext and /usr/lib/jvm/openjdk/jre/lib/ext , then when running _make_, ensure the install is clean and that there aren't any locked files.
