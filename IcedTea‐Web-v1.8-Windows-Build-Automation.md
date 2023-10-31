@@ -39,4 +39,4 @@ If errors are encountered running make, then rerun with the following to highlig
 
 make 2>&1 | grep error
 
-Additionally, make sure there are no stray netx.jars in the extension directories, especially C:\Windows\Sun\Java\lib\ext! and jre lib/ext , then when installing make sure the install is clean and no locking files.
+Additionally, make sure there are no stray netx.jars in the JDK extension directories, especially C:\Windows\Sun\Java\lib\ext and /usr/lib/jvm/openjdk/jre/lib/ext , then when installing make sure the install is clean and there aren't any locked files.
