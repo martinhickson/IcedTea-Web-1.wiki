@@ -34,7 +34,7 @@ make win-installer
 You will find the MSI in the folder win-installer.build, e.g. ~/work/IcedTeaWeb-1/win-installer.build/icedtea-web-1.8.8.5.msi
 ```
 
-Troubleshooting:
+**Troubleshooting:**
 
 If errors are encountered running make, then rerunning with the following arguments will highlight the problems:
 
