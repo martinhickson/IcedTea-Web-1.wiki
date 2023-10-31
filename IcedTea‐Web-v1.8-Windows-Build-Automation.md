@@ -21,11 +21,7 @@ git clone git@github.com:martinhickson/IcedTea-Web-1.git
 cd IcedTea-Web-1/
 git checkout 1.8   #1.8 branch, alternatively checkout a specific tag
 
-#Required for any changes to Makefile.am:
-rm Makefile
-rm Makefile.in
-automake
-
+automake           #Required for any changes to Makefile.am:
 autoreconf -i      #Required for any changes to configure.ac
 export PATH=/usr/lib/jvm/openjdk/bin/:$PATH
 cp html-gen.sh html-gen-windows-line-endings.sh
