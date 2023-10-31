@@ -36,8 +36,8 @@ You will find the MSI in the folder win-installer.build, e.g. ~/work/IcedTeaWeb-
 
 Troubleshooting:
 
-If errors are encountered running make, then rerun with the following to highlight the problems:
+If errors are encountered running make, then rerunning with the following arguments will highlight the problems:
 
 make 2>&1 | grep error
 
-Additionally, make sure there are no stray netx.jars in the JDK extension directories, especially C:\Windows\Sun\Java\lib\ext and /usr/lib/jvm/openjdk/jre/lib/ext , then when installing make sure the install is clean and there aren't any locked files.
+Additionally, make sure there are no superfluous netx jars in the JDK extension directories, especially C:\Windows\Sun\Java\lib\ext and /usr/lib/jvm/openjdk/jre/lib/ext , then when running _make_, ensure the install is clean and there aren't any locked files.
