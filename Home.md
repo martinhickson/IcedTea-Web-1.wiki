@@ -30,6 +30,8 @@ cp html-gen.sh html-gen-windows-line-endings.sh
 sed -i 's/\r$//' html-gen.sh
  
 ./configure --disable-native-plugin --with-wix=C:/PROGRA~2/WIXTOO~1.11/bin --with-jre-home=C:/tools/cygwin/lib/jvm/openjdk/jre --with-jdk-home=C:/tools/cygwin/lib/jvm/openjdk --with-tagsoup=C:/tools/cygwin/usr/share/java/tagsoup.jar --with-wixgen=/usr/bin/wixgen.jar --with-rhino=C:/tools/cygwin/usr/share/java/rhino.jar --with-mslinks=C:/tools/cygwin/usr/share/java/mslinks.jar
+
+#(if the configure command above fails because it cannot find rust, then install it again via: choco install rust)
  
 make
 make install
