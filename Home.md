@@ -32,8 +32,11 @@ cp html-gen.sh html-gen-windows-line-endings.sh
 #Convert DOS line-endings to Unix
 sed -i 's/\r$//' html-gen.sh
 
+#Duplicate the wix folder in C:\Program Files (x86) and rename it to "wix"
+#(as version numbers may vary and the path is important for the following command)
+
 #Note && is used to join commands so if one build command fails then it exits
-./configure --disable-native-plugin --with-wix=C:/PROGRA~2/WIXTOO~1.11/bin \
+./configure --disable-native-plugin --with-wix=C:/PROGRA~2/wix/bin \
 --with-jre-home=C:/tools/cygwin/lib/jvm/openjdk/jre \
 --with-jdk-home=C:/tools/cygwin/lib/jvm/openjdk \
 --with-tagsoup=C:/tools/cygwin/usr/share/java/tagsoup.jar \
