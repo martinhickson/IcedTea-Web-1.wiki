@@ -7,12 +7,12 @@ Install Chocolatey Software Automation tool from website: https://chocolatey.org
 choco feature enable -n allowGlobalConfirmation
 choco install cygwin git cyg-get wixtoolset corretto8jdk rust
 cyg-get git autoconf automake libtool pkg-config m4 zip make unzip
- 
+
 Use Windows Explorer to manually copy C:\Program Files\Amazon Corretto\jdk1.8.0_392 to C:\tools\cygwin\lib\jvm\openjdk
 (or in Cygwin bash use: cp -r /cygdrive/c/Program\ Files/Amazon\ Corretto/jdk1.8.0_* /cygdrive/c/tools/cygwin/lib/jvm/openjdk)
 Download wixgen.jar from GitHub (https://github.com/akashche/wixgen/releases) and place in C:\tools\cygwin\bin
 (cd /bin && curl -o wixgen.jar https://github.com/akashche/wixgen/releases/download/1.7/wixgen.jar)
-  
+
 #Obtain required 3rd party components:
 mkdir -p /usr/share/java
 cd /usr/share/java
@@ -28,7 +28,7 @@ git checkout 1.8   #1.8 branch, alternatively checkout a specific tag
 autoreconf -i
 export PATH=/usr/lib/jvm/openjdk/bin/:$PATH
 cp html-gen.sh html-gen-windows-line-endings.sh
- 
+
 #Convert DOS line-endings to Unix
 sed -i 's/\r$//' html-gen.sh
 
@@ -43,7 +43,7 @@ sed -i 's/\r$//' html-gen.sh
 && make && make install && make win-installer
 
 #(if the configure command above fails because it cannot find rust, then install it again via: choco install rust)
- 
+
 You will find the MSI in the folder win-installer.build, e.g. ~/work/IcedTeaWeb-1/win-installer.build/icedtea-web-1.8.8.5.msi
 
 Linux CentOS 7.6 Build Steps:
