@@ -40,7 +40,7 @@ sed -i 's/\r$//' html-gen.sh
 --with-jre-home=C:/tools/cygwin/lib/jvm/openjdk/jre \
 --with-jdk-home=C:/tools/cygwin/lib/jvm/openjdk \
 --with-tagsoup=C:/tools/cygwin/usr/share/java/tagsoup.jar \
---with-commons-compress=C:/tools/user/share/java/commonscompress.jar \
+--with-commons-compress=C:/tools/usr/share/java/commonscompress.jar \
 --with-wixgen=/usr/bin/wixgen.jar --with-rhino=C:/tools/cygwin/usr/share/java/rhino.jar \
 --with-mslinks=C:/tools/cygwin/usr/share/java/mslinks.jar \
 && make && make install && make win-installer
