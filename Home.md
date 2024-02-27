@@ -25,7 +25,7 @@ curl -o commonscompress.jar https://repo1.maven.org/maven2/org/apache/commons/co
 mkdir ~/work && cd ~/work && git clone https://github.com/martinhickson/IcedTea-Web-1.git
 cd IcedTea-Web-1/
 git checkout 1.8   #1.8 branch, alternatively checkout a specific tag
-autoreconf -i
+autoreconf -i    #N.B. if you need to edit the version number, then edit configure.ac, and rerun this command
 export PATH=/usr/lib/jvm/openjdk/bin/:$PATH
 cp html-gen.sh html-gen-windows-line-endings.sh
 
