@@ -11,7 +11,7 @@ cyg-get git autoconf automake libtool pkg-config m4 zip make unzip
 Use Windows Explorer to manually copy C:\Program Files\Amazon Corretto\jdk1.8.0_392 to C:\tools\cygwin\lib\jvm\openjdk
 (or in Cygwin bash use: cp -r /cygdrive/c/Program\ Files/Amazon\ Corretto/jdk1.8.0_* /cygdrive/c/tools/cygwin/lib/jvm/openjdk)
 Download wixgen.jar from GitHub (https://github.com/akashche/wixgen/releases) and place in C:\tools\cygwin\bin
-(cd /bin && curl -o wixgen.jar https://github.com/akashche/wixgen/releases/download/1.7/wixgen.jar)
+(downloading via curl from there didn't appear to work)
 
 #Obtain required 3rd party components:
 mkdir -p /usr/share/java
