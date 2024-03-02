@@ -1,8 +1,12 @@
+** Coding **
+
 N.B. Use the 1.8 branch: https://github.com/martinhickson/IcedTea-Web-1/tree/1.8
 
-References:
+**References:**
 
 https://github.com/martinhickson/pack200/wiki
+
+** Building ** 
 
 ```
 --------------------------------------------------------------
