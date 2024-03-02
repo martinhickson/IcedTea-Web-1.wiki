@@ -1,4 +1,4 @@
-N.B. Use the 1.8 branch.
+N.B. Use the 1.8 branch: https://github.com/martinhickson/IcedTea-Web-1/tree/1.8
 
 ```
 --------------------------------------------------------------
