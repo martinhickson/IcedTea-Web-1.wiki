@@ -20,4 +20,4 @@ See: https://github.com/martinhickson/IcedTea-Web-1/blob/1.8/BUILDING_EXAMPLES
 
 [Removal of Pack200 from the JDK](https://openjdk.org/jeps/367)
 
-[Issue raised on AdoptOpenJDK/IcedTea-Web](https://github.com/AdoptOpenJDK/IcedTea-Web/issues/936)
+[Issue raised on AdoptOpenJDK/IcedTea-Web (Support for an External Pack200 Component)](https://github.com/AdoptOpenJDK/IcedTea-Web/issues/936)
