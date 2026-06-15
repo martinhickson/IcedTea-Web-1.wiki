@@ -6,7 +6,7 @@ N.B. Use the 1.8 branch: https://github.com/martinhickson/IcedTea-Web-1/tree/1.8
 
 See: https://github.com/martinhickson/IcedTea-Web-1/blob/1.8/BUILDING_EXAMPLES
 
-** Installing Docker on Windows Server **
+Installing Docker on Windows Server (for Docker-based Windows builds)
 
 Download the latest stable Docker Engine static binaries
 Invoke-WebRequest -UseBasicParsing -Uri "https://download.docker.com/win/static/stable/x86_64/docker-24.0.7.zip" -OutFile "$env:TEMP\docker.zip"
