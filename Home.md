@@ -21,7 +21,9 @@ Install the Docker service (runs in the background, no GUI)
 & "$env:ProgramFiles\docker\dockerd.exe" --register-service
 
 Start the service and set it to auto-start
+
 Start-Service docker
+
 Set-Service -Name docker -StartupType Automatic
 
 **References:**
