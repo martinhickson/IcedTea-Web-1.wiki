@@ -6,7 +6,13 @@ N.B. Use the 1.8 branch: https://github.com/martinhickson/IcedTea-Web-1/tree/1.8
 
 See: https://github.com/martinhickson/IcedTea-Web-1/blob/1.8/BUILDING_EXAMPLES
 
-Installing Docker on Windows Server (for Docker-based Windows builds)
+GitHub Runner
+
+To sign the MSI/EXE, one option is a self-hosted GitHub runner.
+
+Jenkinsfile/Docker Compose Option
+
+Installing Docker on Windows Server 2022
 
 Download the latest stable Docker Engine static binaries
 Invoke-WebRequest -UseBasicParsing -Uri "https://download.docker.com/win/static/stable/x86_64/docker-24.0.7.zip" -OutFile "$env:TEMP\docker.zip"
@@ -25,6 +31,26 @@ Start the service and set it to auto-start
 Start-Service docker
 
 Set-Service -Name docker -StartupType Automatic
+
+Creating the jenkins user:
+
+Generate a cryptographically secure random UUID for the password
+$RandomUUID = [guid]::NewGuid().ToString()
+$SecurePassword = ConvertTo-SecureString $RandomUUID -AsPlainText -Force
+
+ Create the local 'jenkins' user
+New-LocalUser -Name "jenkins" `
+              -Password $SecurePassword `
+              -PasswordNeverExpires `
+              -UserMayNotChangePassword `
+              -Description "Dedicated Jenkins CI/CD Agent Service Account"
+
+Add the user to the local Administrators group (Required for Docker daemon access)
+Add-LocalGroupMember -Group "Administrators" -Member "jenkins"
+
+Output the UUID just in case you need it for documentation/auditing 
+Write-Host "Jenkins user created successfully."
+Write-Host "Generated UUID Password (save this to your internal password manager): $RandomUUID"
 
 **References:**
 
